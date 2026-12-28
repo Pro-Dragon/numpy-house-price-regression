@@ -54,7 +54,6 @@ def mean_absolute_error(y_true, y_pred):
     return sum(abs(y_pred - y_true)) / y_true.shape[0]
 
 # Step 16 - root_mean_squared_error
-import math
 def root_mean_squared_error(y_true, y_pred):
     """Compute root mean squared error between targets and predictions.
 
@@ -66,7 +65,7 @@ def root_mean_squared_error(y_true, y_pred):
         float: RMSE value.
     """
     # TODO: return the root mean squared error as a Python float
-    return math.sqrt(sum((y_pred - y_true) ** 2) / y_pred.shape[0])
+    return np.sqrt(np.mean((y_pred - y_true) ** 2))
 
 # Step 17 - r_squared (not yet solved)
 # TODO: implement
