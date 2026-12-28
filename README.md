@@ -22,7 +22,7 @@ python scaffold.py
 - [ ] **10.** make_shuffled_indices
 - [ ] **11.** partition_indices
 - [ ] **12.** subset_xy
-- [ ] **13.** ols_fit
+- [x] **13.** ols_fit
 - [x] **14.** ols_predict
 - [x] **15.** mean_absolute_error
 - [x] **16.** root_mean_squared_error

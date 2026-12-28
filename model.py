@@ -42,8 +42,12 @@ import numpy as np
 # Step 12 - subset_xy (not yet solved)
 # TODO: implement
 
-# Step 13 - ols_fit (not yet solved)
-# TODO: implement
+# Step 13 - ols_fit
+def ols_fit(X, y):
+    # TODO: return the ordinary-least-squares weight vector for a linear model.
+    A = (X.T @ y)
+    b = (X.T @ X)
+    return  np.linalg.solve(b, A)
 
 # Step 14 - ols_predict
 def ols_predict(X, theta):
